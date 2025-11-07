@@ -1,0 +1,86 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Golos Text", sans-serif;
+  font-style: normal;
+  min-height: 100vh;
+  background-color: #000000;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+}
+
+.landing-page {
+  width: 100%;
+  max-width: 1920px;
+  padding: 165px 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.landing-page__caption {
+  color: #ffffff;
+  opacity: 0.5;
+  font-size: 24px;
+  line-height: 30px;
+  text-align: center;
+  display: block;
+}
+.landing-page__main-text {
+  align-items: center;
+  margin: 64px 0 0;
+  font-size: 120px;
+  text-transform: uppercase;
+  text-align: center;
+}
+.landing-page__main-text-image {
+  height: 84px;
+  border-radius: 42px;
+  object-fit: cover;
+}
+.landing-page__main-text-image_first {
+  width: 320px;
+}
+.landing-page__main-text-image_second {
+  width: 360px;
+}
+.landing-page__main-text-image_third {
+  width: 160px;
+}
+.landing-page__main-text-image_fourth {
+  width: 360px;
+}
+.landing-page__button-container {
+  max-width: 1210px;
+  margin-top: 96px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+.landing-page__horizontal-line {
+  position: absolute;
+  margin: 0;
+  border: none;
+  top: calc(50% - 1px);
+  width: 100%;
+  height: 2px;
+  background-color: #ffffff;
+}
+.landing-page__button {
+  padding: 24px 48px;
+  border: none;
+  font-size: 24px;
+  line-height: 32px;
+  background-color: #ffffff;
+  color: #000000;
+  clip-path: polygon(8% 0, 92% 0, 100% 50%, 100% 50%, 92% 100%, 8% 100%, 0 50%, 0 50%);
+  cursor: pointer;
+}
+
+/*# sourceMappingURL=styles.css.map */

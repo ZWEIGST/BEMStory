@@ -1,0 +1,93 @@
+@use './vars';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Golos Text", sans-serif;
+  font-style: normal;
+  min-height: 100vh;
+  background-color: vars.$backgroundColor;
+  color: vars.$mainTextColor;
+  display: flex;
+  justify-content: center;
+}
+
+.landing-page {
+  width: 100%;
+  max-width: 1920px;
+  padding: 165px 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  &__caption {
+    color: vars.$mainTextColor;
+    opacity: 0.5;
+    font-size: 24px;
+    line-height: 30px;
+    text-align: center;
+    display: block;
+  }
+
+  &__main-text {
+    align-items: center;
+    margin: 64px 0 0;
+    font-size: 120px;
+    text-transform: uppercase;
+    text-align: center;
+  }
+  
+  &__main-text-image {
+    height: 84px;
+    border-radius: 42px;
+    object-fit: cover;
+
+    &_first {
+      width: 320px;
+    }
+    &_second {
+      width: 360px;
+    }
+    &_third {
+      width: 160px;
+    }
+    &_fourth {
+      width: 360px;
+    }
+  }
+
+  &__button-container {
+    max-width: 1210px;
+    margin-top: 96px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    position: relative;
+  }
+
+  &__horizontal-line {
+    position: absolute;
+    margin: 0;
+    border: none;
+    top: calc(50% - 1px);
+    width: 100%;
+    height: 2px;
+    background-color: vars.$buttonBackgroundColor;
+  }
+
+  &__button {
+    padding: 24px 48px;
+    border: none;
+    font-size: 24px;
+    line-height: 32px;
+    background-color: vars.$buttonBackgroundColor;
+    color: vars.$buttonTextColor;
+    clip-path: polygon(8% 0, 92% 0, 100% 50%, 100% 50%, 92% 100%, 8% 100%, 0 50%, 0 50%);
+    cursor: pointer;
+  }
+}
